@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 420" role="img" aria-labelledby="title description">
+  <title id="title">航拍图像对抗补丁研究流程</title>
+  <desc id="description">原创教学示意。原始图像与补丁合成后输入参数固定的检测器，输出用于计算损失并更新补丁，测试阶段与干净图像和随机补丁作对比。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#465c58"/></marker>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cad4cd" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1400" height="420" rx="18" fill="#f5f3eb"/>
+  <text x="42" y="47" font-family="sans-serif" font-size="19" fill="#46615c">研究流程 · 原创教学示意</text>
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="42" y="92" width="230" height="196" rx="12" fill="url(#grid)" stroke="#b8c6be"/>
+    <path d="M157 112L168 164L225 198V211L167 193L164 231L181 245V254L157 245L133 254V245L150 231L147 193L89 211V198L146 164Z" fill="#fffdf4" stroke="#46615c" stroke-width="2"/>
+    <rect x="93" y="105" width="130" height="154" rx="4" fill="none" stroke="#2f7263" stroke-width="3"/>
+    <text x="157" y="321" font-size="21" fill="#203f39">航拍图像与目标位置</text>
+    <rect x="338" y="92" width="230" height="196" rx="12" fill="#e3ebe2" stroke="#b8c6be"/>
+    <rect x="410" y="127" width="87" height="87" fill="#d47a43"/>
+    <path d="M410 127H454V171H497V214H410Z" fill="#294c40"/>
+    <rect x="436" y="152" width="33" height="32" fill="#e9d288"/>
+    <text x="453" y="253" font-size="17" fill="#46615c">缩放 · 旋转 · 合成</text>
+    <text x="453" y="321" font-size="21" fill="#203f39">放置对抗补丁</text>
+    <rect x="634" y="92" width="230" height="196" rx="12" fill="#203f39"/>
+    <text x="749" y="174" font-size="28" fill="#fffdf4">目标检测器</text>
+    <text x="749" y="214" font-size="19" fill="#c4d4bb">补丁训练时参数固定</text>
+    <text x="749" y="321" font-size="21" fill="#203f39">得到检测框与分数</text>
+    <rect x="930" y="92" width="428" height="196" rx="12" fill="#e8dfc8" stroke="#c9b98d"/>
+    <text x="1144" y="151" font-size="25" fill="#203f39">训练与评价分别记录</text>
+    <text x="1144" y="194" font-size="19" fill="#46615c">训练 · 计算损失并更新补丁像素</text>
+    <text x="1144" y="230" font-size="19" fill="#46615c">测试 · 干净 / 随机 / 优化补丁对照</text>
+    <text x="1144" y="321" font-size="21" fill="#203f39">保存配置、输出与指标</text>
+  </g>
+  <g fill="none" stroke="#465c58" stroke-width="3" marker-end="url(#arrow)"><path d="M281 190H322"/><path d="M577 190H618"/><path d="M873 190H914"/><path d="M1144 340V375H453V342"/></g>
+  <text x="730" y="399" font-family="sans-serif" font-size="17" fill="#46615c">训练反馈用于调整补丁，实际结果由独立测试集评价</text>
+</svg>

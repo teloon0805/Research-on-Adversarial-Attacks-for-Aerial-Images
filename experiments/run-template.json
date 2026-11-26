@@ -1,0 +1,58 @@
+{
+  "record_type": "model_experiment",
+  "status": "planned",
+  "run_id": null,
+  "started_at": null,
+  "timezone": "Asia/Shanghai",
+  "code_commit": null,
+  "environment_file": null,
+  "seed": null,
+  "dataset": {
+    "name": null,
+    "version": null,
+    "source_url": null,
+    "split_manifest": null,
+    "split_sha256": null,
+    "target_class": null
+  },
+  "model": {
+    "name": null,
+    "upstream_commit": null,
+    "weights_sha256": null,
+    "input_size": null
+  },
+  "attack": {
+    "condition": null,
+    "source_model": null,
+    "source_weights_sha256": null,
+    "upstream_commit": null,
+    "patch_sha256": null,
+    "patch_resolution": null,
+    "area_ratio": null,
+    "placement_rule": null,
+    "transform_settings": null,
+    "training_settings": null
+  },
+  "evaluation": {
+    "confidence_threshold": null,
+    "threshold_comparison": null,
+    "nms_iou_threshold": null,
+    "matching_iou_threshold": null,
+    "matching_rule": null,
+    "ap_implementation": null,
+    "ap_score_floor": null
+  },
+  "outputs": {
+    "predictions_file": null,
+    "metrics_file": null,
+    "training_log": null,
+    "figures": []
+  },
+  "metrics": {
+    "ap": null,
+    "recall": null,
+    "asr": null,
+    "baseline_matched_targets": null,
+    "attacked_missed_targets": null
+  }
+}

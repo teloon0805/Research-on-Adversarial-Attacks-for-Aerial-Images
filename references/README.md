@@ -1,0 +1,28 @@
+# 参考来源
+
+## AP-PA
+
+Jiawei Lian, Shaohui Mei, Shun Zhang, Mingyang Ma. Benchmarking Adversarial Patch Against Aerial Detection. IEEE Transactions on Geoscience and Remote Sensing, 60, 2022.
+
+- [期刊 DOI](https://doi.org/10.1109/TGRS.2022.3225306)
+- [arXiv 论文记录](https://arxiv.org/abs/2210.16765)
+- [作者代码仓库](https://github.com/JiaweiLian/AP-PA)
+- [BibTeX](references.bib)
+
+论文阅读笔记见 [AP-PA 方法](../docs/research/appa.md)。具体复现时记录代码提交与引用版本。
+
+## 候选数据集
+
+- [RSOD 官方发布仓库](https://github.com/RSIA-LIESMARS-WHU/RSOD-Dataset-)
+- [DOTA 官方项目页](https://captain-whu.github.io/DOTA/)
+
+数据获取、版本、许可和实际使用的标注形式在选定数据后补充。
+
+## 图片与素材来源
+
+- `docs/assets/attack-workflow.svg` 是本仓库原创的研究流程示意。
+- `web/index.html` 中的飞机、机场和补丁均为原创教学示意。
+- 教学演示使用人工设定的检测分数。
+- 后续真实检测图保存数据来源和运行编号，文献图片保留作者、图号与出处。
+
+文献引用优先采用原论文与官方项目页，结果转述保持原文的评价口径和实验范围。

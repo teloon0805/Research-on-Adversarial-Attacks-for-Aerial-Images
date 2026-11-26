@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="航拍图像对抗攻击学习记录。通过预设分数和原创机场示意图，理解置信度阈值与检测框的关系。">
+  <title>置信度阈值互动实验 · 航拍图像对抗攻击研究</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="lab.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#lab">跳到互动实验</a>
+  <svg class="symbol-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <pattern id="apron-grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#b9b9a7" stroke-width="0.8"/></pattern>
+      <pattern id="patch-pattern" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="#d47a43"/><path d="M0 0H12V12H24V24H0Z" fill="#244c40"/><rect x="7" y="6" width="11" height="10" fill="#e8d18a"/></pattern>
+      <symbol id="airfield" viewBox="0 0 600 370">
+        <rect width="600" height="370" fill="#c8c9b7"/>
+        <path d="M0 0H600V74H0ZM0 318H600V370H0Z" fill="#879378"/>
+        <rect x="0" y="16" width="600" height="42" fill="#424b42"/>
+        <path d="M0 37H600" stroke="#f0eddc" stroke-width="2" stroke-dasharray="30 24"/>
+        <rect x="0" y="91" width="600" height="207" fill="url(#apron-grid)"/>
+        <path d="M0 285H600M55 91V235Q55 260 80 260H520Q545 260 545 235V91" fill="none" stroke="#c6aa57" stroke-width="3"/>
+        <path d="M133 105V229M467 105V229M277 105H323" stroke="#eee8d3" stroke-width="2"/>
+        <path d="M300 87L312 163L393 207V223L311 198L307 252L330 271V282L300 270L270 282V271L293 252L289 198L207 223V207L288 163Z" fill="#88907e" transform="translate(7 7)" opacity="0.45"/>
+        <path d="M300 87L312 163L393 207V223L311 198L307 252L330 271V282L300 270L270 282V271L293 252L289 198L207 223V207L288 163Z" fill="#faf6e8" stroke="#737f73" stroke-width="1.8"/>
+        <path d="M295 104H305L307 129H293Z" fill="#54786e"/>
+        <path d="M298 142V252" stroke="#dddacb" stroke-width="2"/>
+        <rect x="259" y="192" width="12" height="25" rx="5" fill="#818f82"/>
+        <rect x="329" y="192" width="12" height="25" rx="5" fill="#818f82"/>
+        <text x="22" y="344" fill="#f9f6e8" font-size="12" font-family="monospace" letter-spacing="2">SCHEMATIC AIRFIELD</text>
+        <path d="M565 109V82M565 82L559 93M565 82L571 93" fill="none" stroke="#5b6b5d" stroke-width="1.8"/>
+        <text x="560" y="122" fill="#5b6b5d" font-size="12" font-family="monospace">N</text>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="site-header page-width">
+    <a class="brand" href="../README.md" aria-label="返回项目说明">
+      <span class="brand-symbol" aria-hidden="true">↗</span>
+      <span>航拍图像对抗攻击研究<span class="brand-subtitle">RESEARCH NOTEBOOK</span></span>
+    </a>
+    <nav aria-label="项目导航">
+      <a href="../docs/learning/README.md">学习记录</a>
+      <a href="../docs/thesis/task-book.md">任务书</a>
+      <a href="https://github.com/teloon0805/Research-on-Adversarial-Attacks-for-Aerial-Images">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main class="page-width">
+    <section class="introduction" aria-labelledby="page-title">
+      <div class="intro-heading">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>基础学习 / 互动实验 01</p>
+        <h1 id="page-title">置信度阈值<br>怎样影响检测结果</h1>
+        <p class="intro-copy">模型给出分数，程序依据阈值筛选检测框。移动同一个门槛，观察两张图中的检测框怎样变化。</p>
+      </div>
+      <aside class="experiment-note" aria-label="演示范围">
+        <span class="note-number">01</span>
+        <p class="note-title">先把两个量分开看</p>
+        <p>本页固定原图分数 <strong>0.95</strong>、补丁图分数 <strong>0.45</strong>，只改变筛选阈值。</p>
+        <p class="note-caption">原创示意图与人工预设分数<br>教学模拟，无模型推理</p>
+      </aside>
+    </section>
+
+    <section class="laboratory" id="lab" aria-labelledby="lab-title">
+      <div class="section-heading">
+        <h2 id="lab-title"><span>01 /</span> 同一门槛下的两组结果</h2>
+        <span class="simulation-tag">TEACHING DEMO</span>
+      </div>
+
+      <div class="lab-layout">
+        <div class="comparison">
+          <article class="scene-panel" id="clean-panel" aria-labelledby="clean-title">
+            <div class="panel-topline"><h3 id="clean-title">原始图像</h3><span class="panel-index">A / CLEAN</span></div>
+            <div class="scene-image">
+              <svg viewBox="0 0 600 370" role="img" aria-labelledby="clean-image-title clean-image-desc">
+                <title id="clean-image-title">机场中一架飞机的原图示意</title>
+                <desc id="clean-image-desc">检测分数固定为 0.95，绿色检测框的显示由阈值决定。</desc>
+                <use href="#airfield"/>
+                <g class="detection-overlay" id="clean-box">
+                  <rect x="195" y="75" width="210" height="216" rx="3" fill="none" stroke="#175c49" stroke-width="4"/>
+                  <rect x="195" y="53" width="119" height="23" rx="2" fill="#175c49"/>
+                  <text x="204" y="69" font-size="14" font-family="monospace" fill="#ffffff">aircraft 0.95</text>
+                </g>
+              </svg>
+              <span class="image-label">原创示意 / 预设分数</span>
+            </div>
+            <div class="panel-result"><span>检测分数 <strong class="score">0.95</strong></span><span class="result-badge is-kept" id="clean-status">保留检测框</span></div>
+            <div class="score-track" aria-hidden="true"><span class="score-fill" style="width:95%"></span><span class="threshold-marker"></span></div>
+            <p class="score-explanation" id="clean-comparison">0.95 ≥ 0.50，满足保留条件</p>
+          </article>
+
+          <article class="scene-panel" id="patched-panel" aria-labelledby="patched-title">
+            <div class="panel-topline"><h3 id="patched-title">加入补丁的图像</h3><span class="panel-index">B / PATCHED</span></div>
+            <div class="scene-image">
+              <svg viewBox="0 0 600 370" role="img" aria-labelledby="patched-image-title patched-image-desc">
+                <title id="patched-image-title">同一机场场景加入补丁的示意</title>
+                <desc id="patched-image-desc">飞机仍在原处，附近放置了图案。人工预设的分数是 0.45，检测框根据阈值显示。</desc>
+                <use href="#airfield"/>
+                <rect x="155" y="218" width="48" height="48" fill="url(#patch-pattern)" stroke="#f6e9bb" stroke-width="2"/>
+                <g class="detection-overlay" id="patched-box" visibility="hidden">
+                  <rect x="195" y="75" width="210" height="216" rx="3" fill="none" stroke="#175c49" stroke-width="4"/>
+                  <rect x="195" y="53" width="119" height="23" rx="2" fill="#175c49"/>
+                  <text x="204" y="69" font-size="14" font-family="monospace" fill="#ffffff">aircraft 0.45</text>
+                </g>
+              </svg>
+              <span class="image-label">补丁及降分均为教学设定</span>
+            </div>
+            <div class="panel-result"><span>检测分数 <strong class="score">0.45</strong></span><span class="result-badge is-filtered" id="patched-status">过滤检测框</span></div>
+            <div class="score-track" aria-hidden="true"><span class="score-fill patched-fill" style="width:45%"></span><span class="threshold-marker"></span></div>
+            <p class="score-explanation" id="patched-comparison">0.45 &lt; 0.50，低于保留门槛</p>
+          </article>
+        </div>
+
+        <aside class="controls" aria-label="阈值设置">
+          <div class="control-heading"><span class="control-step">共同评价设置</span><span class="fixed-label">A + B</span></div>
+          <label class="threshold-label" for="threshold">置信度阈值</label>
+          <div class="threshold-readout"><output id="threshold-value" for="threshold">0.50</output><span>两组同步变化</span></div>
+          <input id="threshold" name="threshold" type="range" min="0" max="1" step="0.01" value="0.50" aria-describedby="threshold-help rule-text">
+          <div class="range-endpoints" aria-hidden="true"><span>0.00 · 更宽松</span><span>更严格 · 1.00</span></div>
+          <p id="threshold-help" class="control-help">用鼠标拖动，或使用键盘方向键调整。</p>
+          <div class="preset-buttons" role="group" aria-label="会话中的三个阈值例子">
+            <button type="button" data-threshold="0.30" aria-pressed="false">0.30</button>
+            <button type="button" data-threshold="0.50" aria-pressed="true">0.50</button>
+            <button type="button" data-threshold="0.60" aria-pressed="false">0.60</button>
+          </div>
+          <div class="rule-block" id="rule-text"><span>本页教学规则</span><strong>分数 ≥ 阈值 → 保留</strong><p>真实实现的分数和边界条件<br>按所用检测器核对。</p></div>
+          <button class="primary-button" id="animate" type="button" aria-pressed="false">动态演示门槛变化 <span aria-hidden="true">↔</span></button>
+          <div class="secondary-actions"><button id="reset" type="button">恢复 0.50</button><button id="export" type="button">导出教学记录 ↓</button></div>
+        </aside>
+      </div>
+
+      <div class="live-observation" role="status" aria-live="polite" aria-atomic="true"><span>当前观察</span><p id="observation">原图框保留，补丁图框被过滤。两组使用同一阈值。</p></div>
+      <noscript><p class="noscript-message">开启 JavaScript 后可调整阈值。按本页规则，0.45 在阈值 0.30 时保留，在 0.50 和 0.60 时被过滤。学习记录提供完整说明。</p></noscript>
+    </section>
+
+    <section class="learning-footer" aria-labelledby="learning-title">
+      <div><p class="eyebrow">与你的学习记录对应</p><h2 id="learning-title">评价设置也需要控制变量</h2><p>你已经指出，原图与补丁图的阈值同时变化，会给对比引入额外变量。真实实验还需要固定模型、测试数据、补丁面积与放置规则。</p></div>
+      <div class="learning-links"><a href="../docs/learning/2026-11-26-basics.md"><span>查看问答与纠正过程</span><span aria-hidden="true">↗</span></a><a href="../docs/experiments/protocol.md"><span>查看实验评价约定</span><span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer page-width"><span>航拍图像对抗攻击研究 · 学习与实验档案</span><span>教学模拟 / 原创示意 / 2026-11-26</span></footer>
+</body>
+</html>
