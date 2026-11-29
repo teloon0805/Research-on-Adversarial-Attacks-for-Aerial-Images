@@ -20,6 +20,8 @@ Jiawei Lian, Shaohui Mei, Shun Zhang, Mingyang Ma. Benchmarking Adversarial Patc
 
 学习路线见 [目标检测原理与源码](../docs/learning/2026-11-29-detector-foundations.md)。源码阅读版本不自动作为 AP-PA 复现版本，具体实现与依赖需要匹配。
 
+论文与实现按首页标题和方法版本对应。Faster R-CNN 论文与 YOLOv5 仓库属于不同方法；初代 YOLO 论文也不能作为 YOLOv5 结构与损失的逐项依据。[资料对应关系](../docs/learning/2026-11-29-detector-foundations.md#论文与代码的对应关系)记录了本地材料的核对结果。
+
 ## 候选数据集
 
 - [RSOD 官方发布仓库](https://github.com/RSIA-LIESMARS-WHU/RSOD-Dataset-)

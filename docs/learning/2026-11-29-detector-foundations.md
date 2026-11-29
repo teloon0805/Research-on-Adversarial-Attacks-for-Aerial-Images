@@ -12,6 +12,18 @@
 
 YOLOv5 的源码阅读暂以官方 `v7.0` 标签为参照，便于统一文件位置。它是当前建议的学习版本，不代表已经确认 AP-PA 所用版本，也不冻结正式攻击模型。实际安装、权重和依赖须在预跑前核对。
 
+## 论文与代码的对应关系
+
+本地名为 `yolo.pdf` 的文件经首页核对，实际为《Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks》，共 14 页，版本标记为 `arXiv:1506.01497v3`。文件名不能作为论文方法的判断依据。
+
+| 资料 | 实际内容 | 对应关系 |
+| --- | --- | --- |
+| 本地 `yolo.pdf` | Faster R-CNN 论文 | 用于两阶段检测原理学习，与 YOLOv5 仓库不配套 |
+| `ultralytics/yolov5` 仓库 | YOLOv5 的实现 | 用于当前建议的单阶段检测学习主线 |
+| 《You Only Look Once: Unified, Real-Time Object Detection》 | 初代 YOLO 论文 | 用于理解基本思想，具体结构与损失不能直接对应为 YOLOv5 |
+
+YOLOv5 学习以选定版本的官方源码为准。[官方架构概述](https://docs.ultralytics.com/yolov5/tutorials/architecture-description)可作辅助，该页面注明面向 v6.0/6.1，细节仍需与当前建议的 v7.0 源码核对。Faster R-CNN 可另参考 [Torchvision 实现说明](https://docs.pytorch.org/vision/stable/models/faster_rcnn.html)，其现代变体与原论文配置也应分别记录。
+
 ## 内容与完成标志
 
 | 步骤 | 内容 | 完成标志 |
