@@ -11,6 +11,15 @@ Jiawei Lian, Shaohui Mei, Shun Zhang, Mingyang Ma. Benchmarking Adversarial Patc
 
 论文阅读笔记见 [AP-PA 方法](../docs/research/appa.md)。具体复现时记录代码提交与引用版本。
 
+## 目标检测基础
+
+- [You Only Look Once](https://arxiv.org/abs/1506.02640)：初代 YOLO 原论文，用于理解整体检测思路。
+- [YOLOv5 官方 v7.0](https://github.com/ultralytics/yolov5/tree/v7.0)：当前建议的源码学习参照，具体结构与损失以该版本为准。
+- [Faster R-CNN 原论文](https://arxiv.org/abs/1506.01497)：候选区域与两阶段检测的原始来源。
+- [Torchvision Faster R-CNN](https://docs.pytorch.org/vision/stable/models/faster_rcnn.html)：后续对照官方实现，实际安装版本另行记录。
+
+学习路线见 [目标检测原理与源码](../docs/learning/2026-11-29-detector-foundations.md)。源码阅读版本不自动作为 AP-PA 复现版本，具体实现与依赖需要匹配。
+
 ## 候选数据集
 
 - [RSOD 官方发布仓库](https://github.com/RSIA-LIESMARS-WHU/RSOD-Dataset-)
