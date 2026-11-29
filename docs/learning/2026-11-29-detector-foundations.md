@@ -54,6 +54,26 @@ YOLOv5 学习以选定版本的官方源码为准。[官方架构概述](https:/
 
 推理入口中的梯度关闭设置与补丁优化的梯度需求需要区分，后续攻击训练不能直接照搬推理模式。通用样例推理仅用于理解流程，航拍性能还需在正式数据与适配权重上验证。
 
+## 源码获取记录
+
+2026-11-29，首次完整克隆时连接中断，终端出现 `RPC failed`、`early EOF` 和 `invalid index-pack output`。检查目标目录不存在后，使用浅克隆获取指定学习版本，下载成功。
+
+以下命令在公开资料仓库之外的独立学习目录执行。
+
+```powershell
+git -c http.version=HTTP/1.1 clone --depth 1 --branch v7.0 --single-branch https://github.com/ultralytics/yolov5.git yolov5
+```
+
+| 项目 | 核对结果 |
+| --- | --- |
+| 来源 | 官方 `ultralytics/yolov5` 仓库 |
+| 标签 | `v7.0` |
+| 提交 | `915bbf294bb74c859f0b41f1c23bc395014ea679` |
+| 工作区 | 干净，按标签检出 |
+| 文件 | `detect.py`、`train.py`、`val.py`、`models/yolo.py`、`utils/loss.py`、`requirements.txt` 均存在 |
+
+本次仅获取独立官方源码，未执行依赖安装、权重下载或模型推理。源码保存在公开资料仓库之外，公开记录保留来源、版本和获取过程。
+
 ## 当前状态与问题
 
 学习路线已建立，尚未运行上述检测器或完成源码学习。当前问题：若模型只回答“这张图里有飞机”，却没有给出飞机位置，是否已经完成目标检测？回答待补充。
