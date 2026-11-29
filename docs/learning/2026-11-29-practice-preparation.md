@@ -105,6 +105,8 @@ python --version
 
 ## 当前问题
 
+本日同时评审用户提供的研究指导方案，整理了 [研究方向](../research/scope.md)、[阶段验收](../research/roadmap.md)及 [决策记录](../research/decisions.md)。用户要求详细同步目标等内容并持续更新 GitHub，已将该要求纳入项目协作约定。方案整理不改变当前实验状态，GPU 环境、干净检测和补丁训练继续按步骤推进。
+
 激活后终端提示符是否显示 `aerial-attack`，以及 `python --version` 的实际输出是什么？用户回答待补充。
 
 ## 资源安排参考
