@@ -15,6 +15,8 @@ Jiawei Lian, Shaohui Mei, Shun Zhang, Mingyang Ma. Benchmarking Adversarial Patc
 
 - [RSOD 官方发布仓库](https://github.com/RSIA-LIESMARS-WHU/RSOD-Dataset-)
 - [DOTA 官方项目页](https://captain-whu.github.io/DOTA/)
+- [DOTA 官方开发工具的图像与标签示例](https://github.com/CAPTAIN-WHU/DOTA_devkit/tree/master/example)
+- [DOTA 图像来源、用途与标注格式](https://captain-whu.github.io/DOTA/dataset.html)
 
 数据获取、版本、许可和实际使用的标注形式在选定数据后补充。
 
@@ -23,6 +25,7 @@ Jiawei Lian, Shaohui Mei, Shun Zhang, Mingyang Ma. Benchmarking Adversarial Patc
 - `docs/assets/attack-workflow.svg` 是本仓库原创的研究流程示意。
 - `web/index.html` 中的飞机、机场和补丁均为原创教学示意。
 - 教学演示使用人工设定的检测分数。
+- 数据与标注单元引用 DOTA 官方 `P1088` 示例，来源与文件校验记录见 [样本记录](../docs/assets/dota-p1088-source.json)。
 - 后续真实检测图保存数据来源和运行编号，文献图片保留作者、图号与出处。
 
 文献引用优先采用原论文与官方项目页，结果转述保持原文的评价口径和实验范围。

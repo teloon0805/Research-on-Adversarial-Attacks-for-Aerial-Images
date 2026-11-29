@@ -1,0 +1,30 @@
+{
+  "record_type": "teaching_dataset_example",
+  "retrieved_on": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "source_repository": "https://github.com/CAPTAIN-WHU/DOTA_devkit",
+  "source_ref": "master",
+  "usage_and_annotation_format_url": "https://captain-whu.github.io/DOTA/dataset.html",
+  "image": {
+    "file": "P1088.png",
+    "source_url": "https://raw.githubusercontent.com/CAPTAIN-WHU/DOTA_devkit/master/example/images/P1088.png",
+    "local_path": "data/raw/dota-example/P1088.png",
+    "width": 1599,
+    "height": 1903,
+    "bytes": 5276749,
+    "sha256": "d728a53cabe1d4d64862e23d87be5862c30bbe4e5fca402931d58b298aacfdff"
+  },
+  "annotation": {
+    "file": "P1088.txt",
+    "source_url": "https://raw.githubusercontent.com/CAPTAIN-WHU/DOTA_devkit/master/example/labelTxt/P1088.txt",
+    "local_path": "data/raw/dota-example/P1088.txt",
+    "bytes": 1557,
+    "sha256": "2975eb129e360f1ef3c4e913e092efdadaeac7f0a49ed5e52d89fd7dfd608aeb",
+    "format": "x1 y1 x2 y2 x3 y3 x4 y4 category difficult",
+    "target_counts": {
+      "plane": 22,
+      "small-vehicle": 9,
+      "large-vehicle": 3
+    }
+  }
+}
