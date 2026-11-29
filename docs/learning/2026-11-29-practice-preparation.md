@@ -16,7 +16,7 @@
 | 显存 | 8188 MiB，约 8GB |
 | NVIDIA 驱动 | 566.24 |
 | VS Code 终端中的 Conda | 26.1.1，已由用户截图确认 |
-| 本课题环境 | aerial-attack 已创建，直接调用该环境解释器确认 Python 3.10.22，终端激活待核对 |
+| 本课题环境 | aerial-attack 已创建并在 VS Code 终端激活，截图确认 Python 3.10.22 |
 | 当前默认 Python | 3.13.0，Anaconda 默认解释器 |
 | 当前 PyTorch | 2.11.0+cpu |
 | 当前 torchvision | 0.26.0+cpu |
@@ -88,14 +88,14 @@ conda create -n aerial-attack python=3.10 -y
 
 ## 激活环境与核对版本
 
-截图中创建结束后的终端仍显示 `base`。下一步在同一个终端激活本课题环境，再核对实际 Python 版本。
+创建结束后的早期截图显示 `base`。随后在同一个终端激活本课题环境，再核对实际 Python 版本。
 
 ```powershell
 conda activate aerial-attack
 python --version
 ```
 
-激活后预期终端提示符显示 `aerial-attack`，版本查询输出为已核实的 `Python 3.10.22`。用户终端中的激活结果待补充。
+后续截图显示提示符已变为 `(aerial-attack)`，`python --version` 输出 `Python 3.10.22`，确认 VS Code 当前终端已成功激活该环境。VS Code 编辑器所选解释器还需单独核对，GPU 依赖尚未配置或验收。
 
 ## 阶段性资料同步
 
@@ -103,11 +103,11 @@ python --version
 
 公开材料与本地研究源码分别管理，发布前检查待提交文件及分支完整可达历史。原始数据、模型权重、用户终端附件及 AP-PA 源码保留在本地。当前尚未生成真实检测或攻击指标，实验结果保持待开展状态。
 
-## 当前问题
+## 后续安排
 
 本日同时评审用户提供的研究指导方案，整理了 [研究方向](../research/scope.md)、[阶段验收](../research/roadmap.md)及 [决策记录](../research/decisions.md)。用户要求详细同步目标等内容并持续更新 GitHub，已将该要求纳入项目协作约定。方案整理不改变当前实验状态，GPU 环境、干净检测和补丁训练继续按步骤推进。
 
-激活后终端提示符是否显示 `aerial-attack`，以及 `python --version` 的实际输出是什么？用户回答待补充。
+终端激活与版本核对已完成。当前开始 [AP-PA 标题与摘要导读](../research/appa.md#阅读进度)，先理解研究问题，再继续 GPU 环境与干净检测准备。
 
 ## 资源安排参考
 
