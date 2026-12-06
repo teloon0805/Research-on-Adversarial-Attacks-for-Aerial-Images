@@ -2,6 +2,8 @@
 
 开题报告使用的条目见 [开题参考文献](opening-report.bib)，来源与版本核对记录见 [文献来源记录](../docs/assets/opening-report-sources.json)。正文引用编号与 [开题报告](../docs/thesis/opening-report.md)第五栏一致。
 
+开题报告保留 10 篇经核实的学术文献，以 AP-PA 为首要参考；逐篇核验依据和版本区别见 [核验说明](opening-report-verification.md)。报告采用无表格、无链接的填写格式。软件仓库资料单独用于实现来源与版本记录，不列入本次开题报告的主要参考文献。
+
 ## AP-PA
 
 Jiawei Lian, Shaohui Mei, Shun Zhang, Mingyang Ma. Benchmarking Adversarial Patch Against Aerial Detection. IEEE Transactions on Geoscience and Remote Sensing, 60, 2022.

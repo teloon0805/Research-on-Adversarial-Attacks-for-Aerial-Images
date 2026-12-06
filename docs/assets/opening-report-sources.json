@@ -1,65 +1,270 @@
 [
   {
     "reference_number": 1,
-    "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
-    "doi": "10.1109/TPAMI.2016.2577031",
-    "bibtex_source": "https://api.crossref.org/works/10.1109/TPAMI.2016.2577031/transform/application/x-bibtex",
-    "paper_or_publisher_url": "https://arxiv.org/abs/1506.01497",
-    "checked_on": "2026-12-06",
-    "version_note": "Journal version, 2017, 39(6):1137-1149"
-  },
-  {
-    "reference_number": 2,
-    "title": "You Only Look Once: Unified, Real-Time Object Detection",
-    "doi": "10.1109/CVPR.2016.91",
-    "bibtex_source": "https://api.crossref.org/works/10.1109/CVPR.2016.91/transform/application/x-bibtex",
-    "paper_or_publisher_url": "https://arxiv.org/abs/1506.02640",
-    "checked_on": "2026-12-06",
-    "version_note": null
-  },
-  {
-    "reference_number": 3,
-    "title": "DOTA: A Large-Scale Dataset for Object Detection in Aerial Images",
-    "doi": "10.1109/CVPR.2018.00418",
-    "bibtex_source": "https://api.crossref.org/works/10.1109/CVPR.2018.00418/transform/application/x-bibtex",
-    "paper_or_publisher_url": "https://arxiv.org/abs/1711.10398",
-    "checked_on": "2026-12-06",
-    "version_note": null
-  },
-  {
-    "reference_number": 4,
-    "title": "Explaining and Harnessing Adversarial Examples",
-    "doi": "10.48550/arXiv.1412.6572",
-    "bibtex_source": "https://arxiv.org/bibtex/1412.6572",
-    "paper_or_publisher_url": "https://research.google/pubs/explaining-and-harnessing-adversarial-examples/",
-    "checked_on": "2026-12-06",
-    "version_note": "ICLR 2015 venue verified through Google Research"
-  },
-  {
-    "reference_number": 5,
-    "title": "Adversarial Patch",
-    "doi": "10.48550/arXiv.1712.09665",
-    "bibtex_source": "https://arxiv.org/bibtex/1712.09665",
-    "paper_or_publisher_url": "https://research.google/pubs/adversarial-patch/",
-    "checked_on": "2026-12-06",
-    "version_note": "arXiv v2, revised 2018-05-17"
-  },
-  {
-    "reference_number": 6,
-    "title": "Fooling Automated Surveillance Cameras: Adversarial Patches to Attack Person Detection",
-    "doi": "10.1109/CVPRW.2019.00012",
-    "bibtex_source": "https://api.crossref.org/works/10.1109/CVPRW.2019.00012/transform/application/x-bibtex",
-    "paper_or_publisher_url": "https://openaccess.thecvf.com/content_CVPRW_2019/papers/CV-COPS/Thys_Fooling_Automated_Surveillance_Cameras_Adversarial_Patches_to_Attack_Person_Detection_CVPRW_2019_paper.pdf",
-    "checked_on": "2026-12-06",
-    "version_note": null
-  },
-  {
-    "reference_number": 7,
     "title": "Benchmarking Adversarial Patch Against Aerial Detection",
     "doi": "10.1109/TGRS.2022.3225306",
     "bibtex_source": "https://api.crossref.org/works/10.1109/TGRS.2022.3225306/transform/application/x-bibtex",
     "paper_or_publisher_url": "https://arxiv.org/abs/2210.16765",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-07",
+    "bibliographic_verification": "verified",
+    "verification_basis": "Crossref publisher-deposited metadata; supplied journal PDF first page, methods and experiments",
+    "verified_metadata": {
+      "doi": "10.1109/tgrs.2022.3225306",
+      "title": "Benchmarking Adversarial Patch Against Aerial Detection",
+      "authors": [
+        "Jiawei Lian",
+        "Shaohui Mei",
+        "Shun Zhang",
+        "Mingyang Ma"
+      ],
+      "container": [
+        "IEEE Transactions on Geoscience and Remote Sensing"
+      ],
+      "type": "journal-article",
+      "volume": "60",
+      "issue": null,
+      "page": "1-16",
+      "article_number": null,
+      "published": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "print": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "online": null,
+      "source": "Crossref publisher-deposited metadata",
+      "checked_on": "2026-12-07"
+    },
+    "version_note": "2022 journal version, 16 pages, article 5634616; primary reference"
+  },
+  {
+    "reference_number": 2,
+    "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+    "doi": "10.1109/TPAMI.2016.2577031",
+    "bibtex_source": "https://api.crossref.org/works/10.1109/TPAMI.2016.2577031/transform/application/x-bibtex",
+    "paper_or_publisher_url": "https://arxiv.org/abs/1506.01497",
+    "checked_on": "2026-12-07",
+    "bibliographic_verification": "verified",
+    "verification_basis": "Crossref publisher-deposited metadata",
+    "verified_metadata": {
+      "doi": "10.1109/tpami.2016.2577031",
+      "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+      "authors": [
+        "Shaoqing Ren",
+        "Kaiming He",
+        "Ross Girshick",
+        "Jian Sun"
+      ],
+      "container": [
+        "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+      ],
+      "type": "journal-article",
+      "volume": "39",
+      "issue": "6",
+      "page": "1137-1149",
+      "article_number": null,
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            6,
+            1
+          ]
+        ]
+      },
+      "print": {
+        "date-parts": [
+          [
+            2017,
+            6,
+            1
+          ]
+        ]
+      },
+      "online": null,
+      "source": "Crossref publisher-deposited metadata",
+      "checked_on": "2026-12-07"
+    },
+    "version_note": "Journal version, 2017, 39(6):1137-1149; not the 2015 conference entry"
+  },
+  {
+    "reference_number": 3,
+    "title": "You Only Look Once: Unified, Real-Time Object Detection",
+    "doi": "10.1109/CVPR.2016.91",
+    "bibtex_source": "https://api.crossref.org/works/10.1109/CVPR.2016.91/transform/application/x-bibtex",
+    "paper_or_publisher_url": "https://arxiv.org/abs/1506.02640",
+    "checked_on": "2026-12-07",
+    "bibliographic_verification": "verified",
+    "verification_basis": "Crossref publisher-deposited metadata",
+    "verified_metadata": {
+      "doi": "10.1109/cvpr.2016.91",
+      "title": "You Only Look Once: Unified, Real-Time Object Detection",
+      "authors": [
+        "Joseph Redmon",
+        "Santosh Divvala",
+        "Ross Girshick",
+        "Ali Farhadi"
+      ],
+      "container": [
+        "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)"
+      ],
+      "type": "proceedings-article",
+      "volume": null,
+      "issue": null,
+      "page": "779-788",
+      "article_number": null,
+      "published": {
+        "date-parts": [
+          [
+            2016,
+            6
+          ]
+        ]
+      },
+      "print": {
+        "date-parts": [
+          [
+            2016,
+            6
+          ]
+        ]
+      },
+      "online": null,
+      "source": "Crossref publisher-deposited metadata",
+      "checked_on": "2026-12-07"
+    },
+    "version_note": "Original YOLO paper; not a YOLOv5 architecture paper"
+  },
+  {
+    "reference_number": 4,
+    "title": "DOTA: A Large-Scale Dataset for Object Detection in Aerial Images",
+    "doi": "10.1109/CVPR.2018.00418",
+    "bibtex_source": "https://api.crossref.org/works/10.1109/CVPR.2018.00418/transform/application/x-bibtex",
+    "paper_or_publisher_url": "https://arxiv.org/abs/1711.10398",
+    "checked_on": "2026-12-07",
+    "bibliographic_verification": "verified",
+    "verification_basis": "Crossref publisher-deposited metadata",
+    "verified_metadata": {
+      "doi": "10.1109/cvpr.2018.00418",
+      "title": "DOTA: A Large-Scale Dataset for Object Detection in Aerial Images",
+      "authors": [
+        "Gui-Song Xia",
+        "Xiang Bai",
+        "Jian Ding",
+        "Zhen Zhu",
+        "Serge Belongie",
+        "Jiebo Luo",
+        "Mihai Datcu",
+        "Marcello Pelillo",
+        "Liangpei Zhang"
+      ],
+      "container": [
+        "2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition"
+      ],
+      "type": "proceedings-article",
+      "volume": null,
+      "issue": null,
+      "page": "3974-3983",
+      "article_number": null,
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            6
+          ]
+        ]
+      },
+      "print": {
+        "date-parts": [
+          [
+            2018,
+            6
+          ]
+        ]
+      },
+      "online": null,
+      "source": "Crossref publisher-deposited metadata",
+      "checked_on": "2026-12-07"
+    },
+    "version_note": null
+  },
+  {
+    "reference_number": 5,
+    "title": "Explaining and Harnessing Adversarial Examples",
+    "doi": "10.48550/arXiv.1412.6572",
+    "bibtex_source": "https://arxiv.org/bibtex/1412.6572",
+    "paper_or_publisher_url": "https://research.google/pubs/explaining-and-harnessing-adversarial-examples/",
+    "checked_on": "2026-12-07",
+    "bibliographic_verification": "verified",
+    "verification_basis": "Google Research publication record and arXiv title, authors and version history",
+    "verified_metadata": null,
+    "version_note": "ICLR 2015 venue verified through Google Research"
+  },
+  {
+    "reference_number": 6,
+    "title": "Adversarial Patch",
+    "doi": "10.48550/arXiv.1712.09665",
+    "bibtex_source": "https://arxiv.org/bibtex/1712.09665",
+    "paper_or_publisher_url": "https://research.google/pubs/adversarial-patch/",
+    "checked_on": "2026-12-07",
+    "bibliographic_verification": "verified",
+    "verification_basis": "Google Research publication record and arXiv title, authors and version history",
+    "verified_metadata": null,
+    "version_note": "arXiv v2, revised 2018-05-17; first submitted 2017-12-27"
+  },
+  {
+    "reference_number": 7,
+    "title": "Fooling Automated Surveillance Cameras: Adversarial Patches to Attack Person Detection",
+    "doi": "10.1109/CVPRW.2019.00012",
+    "bibtex_source": "https://api.crossref.org/works/10.1109/CVPRW.2019.00012/transform/application/x-bibtex",
+    "paper_or_publisher_url": "https://openaccess.thecvf.com/content_CVPRW_2019/papers/CV-COPS/Thys_Fooling_Automated_Surveillance_Cameras_Adversarial_Patches_to_Attack_Person_Detection_CVPRW_2019_paper.pdf",
+    "checked_on": "2026-12-07",
+    "bibliographic_verification": "verified",
+    "verification_basis": "Crossref publisher-deposited metadata",
+    "verified_metadata": {
+      "doi": "10.1109/cvprw.2019.00012",
+      "title": "Fooling Automated Surveillance Cameras: Adversarial Patches to Attack Person Detection",
+      "authors": [
+        "Simen Thys",
+        "Wiebe Van Ranst",
+        "Toon Goedeme"
+      ],
+      "container": [
+        "2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)"
+      ],
+      "type": "proceedings-article",
+      "volume": null,
+      "issue": null,
+      "page": "49-55",
+      "article_number": null,
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            6
+          ]
+        ]
+      },
+      "print": {
+        "date-parts": [
+          [
+            2019,
+            6
+          ]
+        ]
+      },
+      "online": null,
+      "source": "Crossref publisher-deposited metadata",
+      "checked_on": "2026-12-07"
+    },
     "version_note": null
   },
   {
@@ -68,7 +273,48 @@
     "doi": "10.1016/j.neucom.2023.03.050",
     "bibtex_source": "https://api.crossref.org/works/10.1016/j.neucom.2023.03.050/transform/application/x-bibtex",
     "paper_or_publisher_url": "https://www.sciencedirect.com/science/article/pii/S0925231223002989",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-07",
+    "bibliographic_verification": "verified",
+    "verification_basis": "Crossref publisher-deposited metadata",
+    "verified_metadata": {
+      "doi": "10.1016/j.neucom.2023.03.050",
+      "title": "Adversarial patch attacks against aerial imagery object detectors",
+      "authors": [
+        "Guijian Tang",
+        "Tingsong Jiang",
+        "Weien Zhou",
+        "Chao Li",
+        "Wen Yao",
+        "Yong Zhao"
+      ],
+      "container": [
+        "Neurocomputing"
+      ],
+      "type": "journal-article",
+      "volume": "537",
+      "issue": null,
+      "page": "128-140",
+      "article_number": null,
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            6
+          ]
+        ]
+      },
+      "print": {
+        "date-parts": [
+          [
+            2023,
+            6
+          ]
+        ]
+      },
+      "online": null,
+      "source": "Crossref publisher-deposited metadata",
+      "checked_on": "2026-12-07"
+    },
     "version_note": null
   },
   {
@@ -77,7 +323,47 @@
     "doi": "10.1016/j.neucom.2024.127431",
     "bibtex_source": "https://api.crossref.org/works/10.1016/j.neucom.2024.127431/transform/application/x-bibtex",
     "paper_or_publisher_url": "https://www.sciencedirect.com/science/article/abs/pii/S0925231224002029",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-07",
+    "bibliographic_verification": "verified",
+    "verification_basis": "Crossref publisher-deposited metadata",
+    "verified_metadata": {
+      "doi": "10.1016/j.neucom.2024.127431",
+      "title": "Adversarial patch-based false positive creation attacks against aerial imagery object detectors",
+      "authors": [
+        "Guijian Tang",
+        "Wen Yao",
+        "Tingsong Jiang",
+        "Yong Zhao",
+        "Jialiang Sun"
+      ],
+      "container": [
+        "Neurocomputing"
+      ],
+      "type": "journal-article",
+      "volume": "579",
+      "issue": null,
+      "page": "127431",
+      "article_number": "127431",
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            4
+          ]
+        ]
+      },
+      "print": {
+        "date-parts": [
+          [
+            2024,
+            4
+          ]
+        ]
+      },
+      "online": null,
+      "source": "Crossref publisher-deposited metadata",
+      "checked_on": "2026-12-07"
+    },
     "version_note": null
   },
   {
@@ -86,15 +372,45 @@
     "doi": "10.1109/TGRS.2025.3584972",
     "bibtex_source": "https://api.crossref.org/works/10.1109/TGRS.2025.3584972/transform/application/x-bibtex",
     "paper_or_publisher_url": "https://doi.org/10.1109/TGRS.2025.3584972",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-07",
+    "bibliographic_verification": "verified",
+    "verification_basis": "Crossref publisher-deposited metadata",
+    "verified_metadata": {
+      "doi": "10.1109/tgrs.2025.3584972",
+      "title": "CCA: A Novel Camouflage Coating Attack on Object Detectors in Remote Sensing Images",
+      "authors": [
+        "Ruiyang Jia",
+        "Ruofei He",
+        "Panyu Yue",
+        "Changhao Sun",
+        "Wei Sun"
+      ],
+      "container": [
+        "IEEE Transactions on Geoscience and Remote Sensing"
+      ],
+      "type": "journal-article",
+      "volume": "63",
+      "issue": null,
+      "page": "1-16",
+      "article_number": null,
+      "published": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      },
+      "print": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      },
+      "online": null,
+      "source": "Crossref publisher-deposited metadata",
+      "checked_on": "2026-12-07"
+    },
     "version_note": null
-  },
-  {
-    "reference_number": 11,
-    "title": "YOLOv5: v7.0",
-    "organization": "Ultralytics",
-    "url": "https://github.com/ultralytics/yolov5/tree/v7.0",
-    "commit": "915bbf294bb74c859f0b41f1c23bc395014ea679",
-    "checked_on": "2026-12-06"
   }
 ]
