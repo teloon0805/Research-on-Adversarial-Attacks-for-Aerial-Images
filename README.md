@@ -15,6 +15,7 @@
 | [项目进度](docs/project-status.md) | 当前状态与近期安排 |
 | [实验设计](docs/experiments/protocol.md) | 对照设置、数据划分与评价指标 |
 | [AP-PA 阅读笔记](docs/research/appa.md) | 方法原理与论文实验 |
+| [文献阅读方法](docs/research/reading-method.md) | 图表阅读、问题记录与精读模板 |
 | [实验记录](experiments/README.md) | 运行配置与结果归档 |
 | [研究笔记](docs/learning/README.md) | 基础概念、数据样例与环境配置 |
 | [论文资料](docs/thesis/outline.md) | 章节安排与任务书 |
