@@ -19,6 +19,7 @@
 | [实验记录](experiments/README.md) | 运行配置与结果归档 |
 | [研究笔记](docs/learning/README.md) | 基础概念、数据样例与环境配置 |
 | [论文资料](docs/thesis/outline.md) | 章节安排与任务书 |
+| [开题报告](docs/thesis/opening-report.md) | 立题依据、研究内容、方案、进度与参考文献 |
 | [参考文献](references/README.md) | 论文与数据集来源 |
 
 ## 研究内容

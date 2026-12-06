@@ -1,0 +1,100 @@
+[
+  {
+    "reference_number": 1,
+    "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+    "doi": "10.1109/TPAMI.2016.2577031",
+    "bibtex_source": "https://api.crossref.org/works/10.1109/TPAMI.2016.2577031/transform/application/x-bibtex",
+    "paper_or_publisher_url": "https://arxiv.org/abs/1506.01497",
+    "checked_on": "2026-12-06",
+    "version_note": "Journal version, 2017, 39(6):1137-1149"
+  },
+  {
+    "reference_number": 2,
+    "title": "You Only Look Once: Unified, Real-Time Object Detection",
+    "doi": "10.1109/CVPR.2016.91",
+    "bibtex_source": "https://api.crossref.org/works/10.1109/CVPR.2016.91/transform/application/x-bibtex",
+    "paper_or_publisher_url": "https://arxiv.org/abs/1506.02640",
+    "checked_on": "2026-12-06",
+    "version_note": null
+  },
+  {
+    "reference_number": 3,
+    "title": "DOTA: A Large-Scale Dataset for Object Detection in Aerial Images",
+    "doi": "10.1109/CVPR.2018.00418",
+    "bibtex_source": "https://api.crossref.org/works/10.1109/CVPR.2018.00418/transform/application/x-bibtex",
+    "paper_or_publisher_url": "https://arxiv.org/abs/1711.10398",
+    "checked_on": "2026-12-06",
+    "version_note": null
+  },
+  {
+    "reference_number": 4,
+    "title": "Explaining and Harnessing Adversarial Examples",
+    "doi": "10.48550/arXiv.1412.6572",
+    "bibtex_source": "https://arxiv.org/bibtex/1412.6572",
+    "paper_or_publisher_url": "https://research.google/pubs/explaining-and-harnessing-adversarial-examples/",
+    "checked_on": "2026-12-06",
+    "version_note": "ICLR 2015 venue verified through Google Research"
+  },
+  {
+    "reference_number": 5,
+    "title": "Adversarial Patch",
+    "doi": "10.48550/arXiv.1712.09665",
+    "bibtex_source": "https://arxiv.org/bibtex/1712.09665",
+    "paper_or_publisher_url": "https://research.google/pubs/adversarial-patch/",
+    "checked_on": "2026-12-06",
+    "version_note": "arXiv v2, revised 2018-05-17"
+  },
+  {
+    "reference_number": 6,
+    "title": "Fooling Automated Surveillance Cameras: Adversarial Patches to Attack Person Detection",
+    "doi": "10.1109/CVPRW.2019.00012",
+    "bibtex_source": "https://api.crossref.org/works/10.1109/CVPRW.2019.00012/transform/application/x-bibtex",
+    "paper_or_publisher_url": "https://openaccess.thecvf.com/content_CVPRW_2019/papers/CV-COPS/Thys_Fooling_Automated_Surveillance_Cameras_Adversarial_Patches_to_Attack_Person_Detection_CVPRW_2019_paper.pdf",
+    "checked_on": "2026-12-06",
+    "version_note": null
+  },
+  {
+    "reference_number": 7,
+    "title": "Benchmarking Adversarial Patch Against Aerial Detection",
+    "doi": "10.1109/TGRS.2022.3225306",
+    "bibtex_source": "https://api.crossref.org/works/10.1109/TGRS.2022.3225306/transform/application/x-bibtex",
+    "paper_or_publisher_url": "https://arxiv.org/abs/2210.16765",
+    "checked_on": "2026-12-06",
+    "version_note": null
+  },
+  {
+    "reference_number": 8,
+    "title": "Adversarial patch attacks against aerial imagery object detectors",
+    "doi": "10.1016/j.neucom.2023.03.050",
+    "bibtex_source": "https://api.crossref.org/works/10.1016/j.neucom.2023.03.050/transform/application/x-bibtex",
+    "paper_or_publisher_url": "https://www.sciencedirect.com/science/article/pii/S0925231223002989",
+    "checked_on": "2026-12-06",
+    "version_note": null
+  },
+  {
+    "reference_number": 9,
+    "title": "Adversarial patch-based false positive creation attacks against aerial imagery object detectors",
+    "doi": "10.1016/j.neucom.2024.127431",
+    "bibtex_source": "https://api.crossref.org/works/10.1016/j.neucom.2024.127431/transform/application/x-bibtex",
+    "paper_or_publisher_url": "https://www.sciencedirect.com/science/article/abs/pii/S0925231224002029",
+    "checked_on": "2026-12-06",
+    "version_note": null
+  },
+  {
+    "reference_number": 10,
+    "title": "CCA: A Novel Camouflage Coating Attack on Object Detectors in Remote Sensing Images",
+    "doi": "10.1109/TGRS.2025.3584972",
+    "bibtex_source": "https://api.crossref.org/works/10.1109/TGRS.2025.3584972/transform/application/x-bibtex",
+    "paper_or_publisher_url": "https://doi.org/10.1109/TGRS.2025.3584972",
+    "checked_on": "2026-12-06",
+    "version_note": null
+  },
+  {
+    "reference_number": 11,
+    "title": "YOLOv5: v7.0",
+    "organization": "Ultralytics",
+    "url": "https://github.com/ultralytics/yolov5/tree/v7.0",
+    "commit": "915bbf294bb74c859f0b41f1c23bc395014ea679",
+    "checked_on": "2026-12-06"
+  }
+]
